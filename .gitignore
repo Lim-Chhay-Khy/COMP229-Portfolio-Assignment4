@@ -1,0 +1,19 @@
+
+node_modules/
+
+
+.env
+.env.local
+.env.*
+!.env.example
+
+
+dist/
+client/dist/
+
+*.log
+# Cypress generated evidence (save separately for submission)
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+cypress.env.json
