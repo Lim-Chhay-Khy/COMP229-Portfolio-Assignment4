@@ -232,7 +232,7 @@ function HomePage({ submittedContact, onNavigate, projectCount }) {
           </p>
         )}
         <p className="eyebrow">{portfolio.location}</p>
-        <h1>Welcome to my React portfolio.</h1>
+        <h1>Welcome to my AI Software Engineering portfolio.</h1>
         <p className="hero-text">{portfolio.mission}</p>
         <div className="action-row">
           <button className="primary-action" type="button" onClick={() => onNavigate('about')}>
